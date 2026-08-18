@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_tanknise_method",
+  "source_file": "Tanknise Method.sas",
+  "source_blob_sha": "4d911a6218eae4c5aab8172ea64d5eaae6a8f5cc",
+  "source_commit": "2e46dff8d4e599ecd703a39c1302003726612f35",
+  "notes": "Tank-treats-WTP-as-a-tank variant of the water-distribution schedule optimization, using the lockdown demand pattern. Two edits to run standalone: (1) the original script defines `data demand_lockdown` but the PROC OPTMODEL block reads `data demand` -- an evident name mismatch in the author's own script since no other dataset named demand exists; renamed the DATA step to `demand` to match what the read statement (and every sibling script in this repo) expects, no logic changed. (2) replaced `proc import ... datafile=\"/home/u47247130/sasuser.v94/...\"` (the author's personal SAS Studio path) with the equivalent inline DATALINES tariff table used verbatim in the repo's other scripts. Solves to Optimal on Jenner."
+}

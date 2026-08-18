@@ -1,0 +1,25 @@
+
+                        The OPTMODEL Procedure
+
+                           Problem Summary
+  Objective Sense               Minimization
+  Objective Function            TOTALCOST
+  Objective Type                Linear
+
+  Number of Variables           240
+  Bounded Above                 0
+  Bounded Below                 192
+  Bounded Below and Above       48
+  Free                          0
+  Fixed                         0
+
+  Number of Constraints         98
+  Integer Variables             48
+
+                          Solution Summary
+  Solver                        MILP
+  Objective Function            TOTALCOST
+  Solution Status               Optimal
+
+  {}
+  0
