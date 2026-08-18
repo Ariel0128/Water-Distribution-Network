@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_original_problem",
+  "source_file": "Original Problem.sas",
+  "source_blob_sha": "855dc38dba29165f94c38d1593fb613a975e36c8",
+  "source_commit": "2e46dff8d4e599ecd703a39c1302003726612f35",
+  "notes": "Base water-distribution network-flow schedule optimization (PROC OPTMODEL MILP: tanks, pumps, valves, hourly tariffs). Fully self-contained with inline DATALINES in the original script -- no edits needed beyond options obs=100 in autoexec. Solves to Optimal on Jenner."
+}

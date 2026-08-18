@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_full_extension_pump",
+  "source_file": "Full extension & pump.sas",
+  "source_blob_sha": "3ae722779fc347ce7785f34a8607e8e3e56b2d84",
+  "source_commit": "2e46dff8d4e599ecd703a39c1302003726612f35",
+  "notes": "Full extension variant: applies the paired-hour equal-flow constraint to the WTP source, both valves, and both pumps simultaneously, run against the pandemic-lockdown demand profile (Ellerslie/Penrose usage +50%, Newmarket -90%, per the README's lockdown scenario). Replaced the three `proc import ... datafile=\"/home/u47247130/sasuser.v94/optimisation/*.csv\"` statements with inline DATALINES for demand_lockdown and tariffs, reusing the exact values from the repo's other scripts. No PROC OPTMODEL logic touched. Solves to Optimal on Jenner."
+}

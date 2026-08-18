@@ -1,0 +1,144 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA supply
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote supply (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tariffs
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote tariffs (24 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA demand
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote demand (3 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA nodes
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote nodes (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hour
+
+
+NOTE: Wrote hour (24 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC OPTMODEL 
+
+NOTE: Using Python scipy version 1.16.3
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_1' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_2' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_3' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_4' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_5' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_6' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_7' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_8' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_9' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_10' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_11' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_12' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_13' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_14' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_15' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_16' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_17' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_18' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_19' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_20' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_21' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_22' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_23' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP1_24' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_E" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_1' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_2' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_3' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_4' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_5' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_6' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_7' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_8' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_9' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_10' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_11' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_12' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_13' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_14' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_15' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_16' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_17' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_18' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_19' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_20' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_21' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_22' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_23' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'PUMP2_24' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_P" , "Tank_N" , h ] <= 200).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_1' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_2' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_3' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_4' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_5' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_6' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_7' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_8' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_9' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_10' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_11' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_12' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_13' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_14' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_15' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_16' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_17' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_18' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_19' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_20' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_21' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_22' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_23' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_24' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_1' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_2' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_3' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_4' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_5' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_6' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_7' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_8' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_9' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_10' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_11' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_12' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_13' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_14' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_15' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_16' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_17' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_18' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_19' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_20' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_21' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_22' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_23' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_24' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+NOTE: PROC OPTMODEL completed.

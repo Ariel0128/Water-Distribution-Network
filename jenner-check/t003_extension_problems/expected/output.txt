@@ -1,0 +1,24 @@
+
+                        The OPTMODEL Procedure
+
+                           Problem Summary
+  Objective Sense               Minimization
+  Objective Function            TOTALCOST
+  Objective Type                Linear
+
+  Number of Variables           360
+  Bounded Above                 0
+  Bounded Below                 312
+  Bounded Below and Above       48
+  Free                          0
+  Fixed                         0
+
+  Number of Constraints         458
+  Integer Variables             48
+
+                          Solution Summary
+  Solver                        MILP
+  Objective Function            TOTALCOST
+  Solution Status               Optimal
+
+  {Clear Tank_E Tank_P Tank_N WTP} {Ellersli Penrose Newmarke}

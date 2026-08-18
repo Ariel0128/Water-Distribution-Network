@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_extension_problems",
+  "source_file": "Extension Problems.sas",
+  "source_blob_sha": "205a18380f1d6746f48c30c18633ccc378eec4ca",
+  "source_commit": "2e46dff8d4e599ecd703a39c1302003726612f35",
+  "notes": "Extension-1 variant of the schedule optimization: adds the extension_WTP paired-hour constraint (source flow held equal across each 2-hour block) on top of the base model, with WTP folded into the tank set. Replaced the two `proc import ... datafile=\"/home/u47247130/sasuser.v94/optimisation/*.csv\"` statements (the author's personal SAS Studio Enterprise path, not resolvable outside their account) with inline DATALINES carrying the same demand/tariff values used elsewhere in the repo. No PROC OPTMODEL logic touched. Solves to Optimal on Jenner."
+}

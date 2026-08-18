@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T02:54:00Z",
+  "_captured_run_id": "r_2d64a849d86348638062eb457241a653",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: DATA demand",
+    "NOTE: DATA tariffs",
+    "NOTE: DATA supply",
+    "NOTE: PROC OPTMODEL",
+    "NOTE: PROC OPTMODEL completed."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"]
+}

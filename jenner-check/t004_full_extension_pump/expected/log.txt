@@ -1,0 +1,178 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA demand_lockdown
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote demand_lockdown (3 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tariffs
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote tariffs (24 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA supply
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote supply (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA nodes
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote nodes (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hour
+
+
+NOTE: Wrote hour (24 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC OPTMODEL 
+
+NOTE: Using Python scipy version 1.16.3
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_1' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_2' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_3' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_4' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_5' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_6' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_7' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_8' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_9' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_10' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_11' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_12' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_13' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_14' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_15' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_16' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_17' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_18' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_19' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_20' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_21' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_22' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_23' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Ellersli_24' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_1' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_2' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_3' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_4' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_5' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_6' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_7' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_8' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_9' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_10' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_11' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_12' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_13' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_14' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_15' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_16' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_17' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_18' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_19' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_20' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_21' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_22' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_23' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Penrose_24' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_1' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_2' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_3' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_4' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_5' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_6' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_7' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_8' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_9' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_10' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_11' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_12' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_13' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_14' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_15' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_16' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_17' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_18' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_19' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_20' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_21' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_22' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_23' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'DEMAND_CON_Newmarke_24' references no decision variable after expansion and was not added to the model (expression: FlowIn [ k , h ] = demand [ k , h ]).
+WARNING: PROC OPTMODEL: Constraint 'FINAL_VOLUME_Clear' references no decision variable after expansion and was not added to the model (expression: Volume [ k , final ] = initial [ k ]).
+WARNING: PROC OPTMODEL: Constraint 'FINAL_VOLUME_Tank_E' references no decision variable after expansion and was not added to the model (expression: Volume [ k , final ] = initial [ k ]).
+WARNING: PROC OPTMODEL: Constraint 'FINAL_VOLUME_Tank_P' references no decision variable after expansion and was not added to the model (expression: Volume [ k , final ] = initial [ k ]).
+WARNING: PROC OPTMODEL: Constraint 'FINAL_VOLUME_Tank_N' references no decision variable after expansion and was not added to the model (expression: Volume [ k , final ] = initial [ k ]).
+WARNING: PROC OPTMODEL: Constraint 'FINAL_VOLUME_WTP' references no decision variable after expansion and was not added to the model (expression: Volume [ k , final ] = initial [ k ]).
+WARNING: PROC OPTMODEL: Constraint 'PRIMARY_VOLUME_Clear' references no decision variable after expansion and was not added to the model (expression: Volume [ k , primary ] = initial [ k ]).
+WARNING: PROC OPTMODEL: Constraint 'PRIMARY_VOLUME_Tank_E' references no decision variable after expansion and was not added to the model (expression: Volume [ k , primary ] = initial [ k ]).
+WARNING: PROC OPTMODEL: Constraint 'PRIMARY_VOLUME_Tank_P' references no decision variable after expansion and was not added to the model (expression: Volume [ k , primary ] = initial [ k ]).
+WARNING: PROC OPTMODEL: Constraint 'PRIMARY_VOLUME_Tank_N' references no decision variable after expansion and was not added to the model (expression: Volume [ k , primary ] = initial [ k ]).
+WARNING: PROC OPTMODEL: Constraint 'PRIMARY_VOLUME_WTP' references no decision variable after expansion and was not added to the model (expression: Volume [ k , primary ] = initial [ k ]).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_1' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_2' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_3' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_4' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_5' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_6' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_7' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_8' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_9' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_10' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_11' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_12' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_13' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_14' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_15' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_16' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_17' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_18' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_19' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_20' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_21' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_22' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_23' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE1_CON2_24' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Tank_E" , "Tank_N" , h ] <= 100).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_1' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_2' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_3' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_4' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_5' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_6' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_7' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_8' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_9' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_10' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_11' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_12' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_13' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_14' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_15' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_16' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_17' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_18' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_19' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_20' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_21' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_22' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_23' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+WARNING: PROC OPTMODEL: Constraint 'VALVE2_CON2_24' references no decision variable after expansion and was not added to the model (expression: NumFlow [ "Clear" , "Tank_P" , h ] <= 180).
+NOTE: PROC OPTMODEL completed.
